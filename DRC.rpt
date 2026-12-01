@@ -1,0 +1,1983 @@
+** Drc report for 8bit-computer.kicad_pcb **
+** Created on 2026-11-26T12:13:16 **
+** Report includes: Errors, Warnings **
+
+** Found 541 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(74.2950 mm, 115.5700 mm): Footprint D31
+    @(80.6450 mm, 115.5700 mm): Footprint D32
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(132.7150 mm, 34.9250 mm): Footprint U40
+    @(145.9230 mm, 34.9250 mm): Footprint U41
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(159.1310 mm, 34.9250 mm): Footprint U42
+    @(172.3390 mm, 34.9250 mm): Footprint U43
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(159.1310 mm, 34.9250 mm): Footprint U42
+    @(145.9230 mm, 34.9250 mm): Footprint U41
+[starved_thermal]: Thermal relief connection to zone incomplete (layer GND.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(12.7000 mm, 15.2400 mm): Zone [GND] on GND.Cu, priority 0
+    @(193.0400 mm, 15.2400 mm): PTH pad 2 [GND] of R13
+[starved_thermal]: Thermal relief connection to zone incomplete (layer VCC.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(12.7000 mm, 15.2400 mm): Zone [VCC] on VCC.Cu, priority 0
+    @(140.9700 mm, 104.1400 mm): PTH pad 20 [VCC] of U7
+[starved_thermal]: Thermal relief connection to zone incomplete (layer GND.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(12.7000 mm, 15.2400 mm): Zone [GND] on GND.Cu, priority 0
+    @(200.6600 mm, 88.9000 mm): PTH pad 2 [GND] of R15
+[starved_thermal]: Thermal relief connection to zone incomplete (layer GND.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(12.7000 mm, 15.2400 mm): Zone [GND] on GND.Cu, priority 0
+    @(200.6600 mm, 92.0750 mm): PTH pad 2 [GND] of R20
+[starved_thermal]: Thermal relief connection to zone incomplete (layer VCC.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(12.7000 mm, 15.2400 mm): Zone [VCC] on VCC.Cu, priority 0
+    @(104.7750 mm, 45.7200 mm): PTH pad 20 [VCC] of U36
+[starved_thermal]: Thermal relief connection to zone incomplete (layer VCC.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(12.7000 mm, 15.2400 mm): Zone [VCC] on VCC.Cu, priority 0
+    @(179.0700 mm, 78.1050 mm): PTH pad 16 [VCC] of U38
+[starved_thermal]: Thermal relief connection to zone incomplete (layer VCC.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(12.7000 mm, 15.2400 mm): Zone [VCC] on VCC.Cu, priority 0
+    @(92.7100 mm, 14.6050 mm): PTH pad 8 [VCC] of U39
+[starved_thermal]: Thermal relief connection to zone incomplete (layer GND.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(12.7000 mm, 15.2400 mm): Zone [GND] on GND.Cu, priority 0
+    @(67.3100 mm, 15.2400 mm): PTH pad 2 [GND] of R59
+[starved_thermal]: Thermal relief connection to zone incomplete (layer GND.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(12.7000 mm, 15.2400 mm): Zone [GND] on GND.Cu, priority 0
+    @(163.8300 mm, 111.7600 mm): PTH pad 10 [GND] of U7
+[starved_thermal]: Thermal relief connection to zone incomplete (layer GND.Cu; 1 spokes connected to isolated island)
+    Local override; error
+    @(12.7000 mm, 15.2400 mm): Zone [GND] on GND.Cu, priority 0
+    @(169.5450 mm, 75.5650 mm): PTH pad 2 [GND] of U12
+[starved_thermal]: Thermal relief connection to zone incomplete (layer GND.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(12.7000 mm, 15.2400 mm): Zone [GND] on GND.Cu, priority 0
+    @(45.7200 mm, 43.1800 mm): PTH pad 2 [GND] of U24
+[starved_thermal]: Thermal relief connection to zone incomplete (layer GND.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(12.7000 mm, 15.2400 mm): Zone [GND] on GND.Cu, priority 0
+    @(66.6750 mm, 43.1800 mm): PTH pad 2 [GND] of U25
+[starved_thermal]: Thermal relief connection to zone incomplete (layer GND.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(12.7000 mm, 15.2400 mm): Zone [GND] on GND.Cu, priority 0
+    @(50.8000 mm, 45.7200 mm): PTH pad 15 [GND] of U33
+[starved_thermal]: Thermal relief connection to zone incomplete (layer GND.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(12.7000 mm, 15.2400 mm): Zone [GND] on GND.Cu, priority 0
+    @(65.4050 mm, 97.1550 mm): PTH pad 12 [GND] of U47
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(25.6540 mm, 64.1350 mm): PTH pad 1 [VCC] of J1
+    @(23.6540 mm, 64.1350 mm): PTH pad 4 [GND] of J1
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(25.6540 mm, 64.1350 mm): PTH pad 1 [VCC] of J1
+    @(23.6540 mm, 64.1350 mm): PTH pad 4 [GND] of J1
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(25.6540 mm, 61.6350 mm): PTH pad 2 [Net-(J1-Pad2)] of J1
+    @(23.6540 mm, 61.6350 mm): PTH pad 3 [Net-(J1-Pad3)] of J1
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(25.6540 mm, 61.6350 mm): PTH pad 2 [Net-(J1-Pad2)] of J1
+    @(23.6540 mm, 61.6350 mm): PTH pad 3 [Net-(J1-Pad3)] of J1
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(97.1550 mm, 104.7750 mm): Track [/A register/BUS_7] on F.Cu, length 0.6350 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(117.4750 mm, 100.9650 mm): Track [/A register/CLK] on B.Cu, length 0.8980 mm
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(11.4300 mm, 13.9700 mm): Zone [<no net>] on B.Cu, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(11.4300 mm, 13.9700 mm): Zone [<no net>] on F.Cu, priority 0
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(10.1600 mm, 158.7500 mm): Segment on Edge.Cuts
+    @(12.7000 mm, 15.2400 mm): Dimension '140.97' on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(10.1600 mm, 12.7000 mm): Segment on Edge.Cuts
+    @(12.7000 mm, 15.2400 mm): Dimension '187.325' on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(10.1600 mm, 158.7500 mm): Segment on Edge.Cuts
+    @(10.2870 mm, 23.4550 mm): Reference field of C13
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(10.1600 mm, 158.7500 mm): Segment on Edge.Cuts
+    @(10.2870 mm, 85.0500 mm): Reference field of C18
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(10.1600 mm, 12.7000 mm): Segment on Edge.Cuts
+    @(189.2300 mm, 12.8700 mm): Reference field of R13
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(10.1600 mm, 158.7500 mm): Segment on Edge.Cuts
+    @(10.6680 mm, 76.2000 mm): Reference field of U29
+[lib_footprint_mismatch]: Footprint 'DPDT-pushbutton' does not match copy in library '8bit-custom-footprints'
+    Local override; warning
+    @(17.1450 mm, 95.2500 mm): Footprint SW2
+[lib_footprint_mismatch]: Footprint 'DIP-20_W7.62mm' does not match copy in library 'Package_DIP'
+    Local override; warning
+    @(63.5000 mm, 107.9500 mm): Footprint U13
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(187.9600 mm, 34.2900 mm): Footprint D1
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(41.2750 mm, 115.5700 mm): Footprint D26
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(47.8790 mm, 115.5700 mm): Footprint D27
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(54.4830 mm, 115.5700 mm): Footprint D28
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(61.0870 mm, 115.5700 mm): Footprint D29
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(67.6910 mm, 115.5700 mm): Footprint D30
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(74.2950 mm, 115.5700 mm): Footprint D31
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(80.6450 mm, 115.5700 mm): Footprint D32
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(87.2490 mm, 115.5700 mm): Footprint D33
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(25.4000 mm, 89.5350 mm): Footprint D34
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(25.4000 mm, 96.1390 mm): Footprint D35
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(34.2900 mm, 20.3200 mm): Footprint D44
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(40.8940 mm, 20.3200 mm): Footprint D45
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(47.4980 mm, 20.3200 mm): Footprint D46
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(54.1020 mm, 20.3200 mm): Footprint D47
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(20.7010 mm, 20.9550 mm): Footprint D49
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(99.6950 mm, 140.3350 mm): Footprint D50
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(93.0910 mm, 140.3350 mm): Footprint D52
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(86.4870 mm, 140.3350 mm): Footprint D53
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(79.8830 mm, 140.3350 mm): Footprint D55
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(73.2790 mm, 140.3350 mm): Footprint D56
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(31.7500 mm, 76.2000 mm): Footprint D58
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(38.3540 mm, 76.2000 mm): Footprint D59
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(44.9580 mm, 76.2000 mm): Footprint D60
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(51.5620 mm, 76.2000 mm): Footprint D61
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(58.1660 mm, 76.2000 mm): Footprint D62
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(64.7700 mm, 76.2000 mm): Footprint D63
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(71.3740 mm, 76.2000 mm): Footprint D64
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(77.9780 mm, 76.2000 mm): Footprint D65
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(91.1860 mm, 76.2000 mm): Footprint D67
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(97.7900 mm, 76.2000 mm): Footprint D68
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(104.3940 mm, 76.2000 mm): Footprint D69
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(110.9980 mm, 76.2000 mm): Footprint D70
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(117.6020 mm, 76.2000 mm): Footprint D71
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(124.2060 mm, 76.2000 mm): Footprint D72
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(130.8100 mm, 76.2000 mm): Footprint D73
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(104.1400 mm, 20.9550 mm): Footprint D82
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(110.7440 mm, 20.9550 mm): Footprint D83
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(117.3480 mm, 20.9550 mm): Footprint D84
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(123.9520 mm, 20.9550 mm): Footprint D85
+[lib_footprint_mismatch]: Footprint 'DPDT-pushbutton' does not match copy in library '8bit-custom-footprints'
+    Local override; warning
+    @(17.1450 mm, 33.0200 mm): Footprint SW6
+[lib_footprint_mismatch]: Footprint 'DIP-24_W15.24mm_Socket' does not match copy in library 'Package_DIP'
+    Local override; warning
+    @(130.8100 mm, 54.6100 mm): Footprint U45
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(198.1200 mm, 124.4600 mm): Footprint C1
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(93.9800 mm, 132.7150 mm): Footprint C2
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(15.2400 mm, 118.1100 mm): Footprint C3
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(19.0500 mm, 53.3400 mm): Footprint C4
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(20.3200 mm, 137.1600 mm): Footprint C5
+[lib_footprint_mismatch]: Footprint 'CP_Radial_D5.0mm_P2.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(25.4000 mm, 135.2550 mm): Footprint C6
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(12.0650 mm, 28.5750 mm): Footprint C7
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(100.9650 mm, 24.7650 mm): Footprint C8
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(101.6000 mm, 43.1800 mm): Footprint C9
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(198.7550 mm, 116.8400 mm): Footprint C10
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(185.4200 mm, 150.4950 mm): Footprint C11
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(92.0750 mm, 43.1800 mm): Footprint C12
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(12.0650 mm, 20.9550 mm): Footprint C13
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(194.3100 mm, 43.8150 mm): Footprint C14
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(37.4650 mm, 100.3300 mm): Footprint C15
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(68.5800 mm, 95.8850 mm): Footprint C16
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(74.9300 mm, 92.7100 mm): Footprint C17
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(12.0650 mm, 82.5500 mm): Footprint C18
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(72.3900 mm, 97.7900 mm): Footprint C19
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(89.5350 mm, 43.1800 mm): Footprint C20
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(160.6550 mm, 137.1600 mm): Footprint C21
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(198.1200 mm, 95.2500 mm): Footprint C22
+[lib_footprint_mismatch]: Footprint 'C_Disc_D4.3mm_W1.9mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(198.1200 mm, 102.8700 mm): Footprint C23
+[lib_footprint_mismatch]: Footprint 'CP_Radial_D5.0mm_P2.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(187.9600 mm, 147.3200 mm): Footprint C24
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(130.8100 mm, 63.5000 mm): Footprint D2
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(137.4140 mm, 63.5000 mm): Footprint D3
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(144.0180 mm, 63.5000 mm): Footprint D4
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(150.6220 mm, 63.5000 mm): Footprint D5
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(157.2260 mm, 63.5000 mm): Footprint D6
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(163.8300 mm, 63.5000 mm): Footprint D7
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(170.4340 mm, 63.5000 mm): Footprint D8
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(177.0380 mm, 63.5000 mm): Footprint D9
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(127.0000 mm, 132.7150 mm): Footprint D10
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(140.2080 mm, 132.7150 mm): Footprint D12
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(146.8120 mm, 132.7150 mm): Footprint D13
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(153.4160 mm, 132.7150 mm): Footprint D14
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(160.0200 mm, 132.7150 mm): Footprint D15
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(166.6240 mm, 132.7150 mm): Footprint D16
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(173.2280 mm, 132.7150 mm): Footprint D17
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(140.9700 mm, 90.1700 mm): Footprint D18
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(147.5740 mm, 90.1700 mm): Footprint D19
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(154.1780 mm, 90.1700 mm): Footprint D20
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(160.7820 mm, 90.1700 mm): Footprint D21
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(167.3860 mm, 90.1700 mm): Footprint D22
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(173.9900 mm, 90.1700 mm): Footprint D23
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(180.5940 mm, 90.1700 mm): Footprint D24
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(187.1980 mm, 90.1700 mm): Footprint D25
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(49.5300 mm, 63.5000 mm): Footprint D36
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(56.1340 mm, 63.5000 mm): Footprint D37
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(62.7380 mm, 63.5000 mm): Footprint D38
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(69.3420 mm, 63.5000 mm): Footprint D39
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(75.9460 mm, 63.5000 mm): Footprint D40
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(82.5500 mm, 63.5000 mm): Footprint D41
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(89.1540 mm, 63.5000 mm): Footprint D42
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(95.7580 mm, 63.5000 mm): Footprint D43
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(27.3050 mm, 20.9550 mm): Footprint D48
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(64.1350 mm, 140.3350 mm): Footprint D51
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(57.5310 mm, 140.3350 mm): Footprint D54
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(50.6730 mm, 140.3350 mm): Footprint D57
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(104.1400 mm, 125.7300 mm): Footprint D74
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(110.7440 mm, 125.7300 mm): Footprint D75
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(117.3480 mm, 125.7300 mm): Footprint D76
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(123.9520 mm, 125.7300 mm): Footprint D77
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(130.5560 mm, 125.7300 mm): Footprint D78
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(137.1600 mm, 125.7300 mm): Footprint D79
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(143.7640 mm, 125.7300 mm): Footprint D80
+[lib_footprint_mismatch]: Footprint 'LED_D5.0mm' does not match copy in library 'LED_THT'
+    Local override; warning
+    @(150.3680 mm, 125.7300 mm): Footprint D81
+[lib_footprint_mismatch]: Footprint 'USB_B_OST_USB-B1HSxx_Horizontal' does not match copy in library 'Connector_USB'
+    Local override; warning
+    @(25.6540 mm, 64.1350 mm): Footprint J1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(29.2100 mm, 151.7650 mm): Footprint R1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(19.0500 mm, 151.7650 mm): Footprint R2
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(20.3200 mm, 133.9850 mm): Footprint R3
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(24.7650 mm, 107.3150 mm): Footprint R4
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(24.7650 mm, 104.1400 mm): Footprint R5
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(24.7650 mm, 100.9650 mm): Footprint R6
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(158.7500 mm, 57.7850 mm): Footprint R7
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(133.9850 mm, 57.7850 mm): Footprint R8
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(185.4200 mm, 18.4150 mm): Footprint R9
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(120.0150 mm, 42.5450 mm): Footprint R10
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(100.9650 mm, 56.5150 mm): Footprint R11
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(187.9600 mm, 72.3900 mm): Footprint R12
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(185.4200 mm, 15.2400 mm): Footprint R13
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(126.3650 mm, 81.2800 mm): Footprint R14
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(193.0400 mm, 88.9000 mm): Footprint R15
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(109.8550 mm, 42.5450 mm): Footprint R16
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(120.0150 mm, 39.3700 mm): Footprint R17
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(116.2050 mm, 81.2800 mm): Footprint R18
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(126.3650 mm, 84.4550 mm): Footprint R19
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(193.0400 mm, 92.0750 mm): Footprint R20
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(166.3700 mm, 95.2500 mm): Footprint R21
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(176.5300 mm, 95.2500 mm): Footprint R22
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(186.6900 mm, 95.2500 mm): Footprint R23
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(128.2700 mm, 147.9550 mm): Footprint R24
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(133.3500 mm, 147.9550 mm): Footprint R25
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(143.5100 mm, 147.9550 mm): Footprint R26
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(156.2100 mm, 127.6350 mm): Footprint R27
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(153.6700 mm, 147.9550 mm): Footprint R28
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(153.6700 mm, 151.1300 mm): Footprint R29
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(166.3700 mm, 127.6350 mm): Footprint R30
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(191.7700 mm, 145.4150 mm): Footprint R31
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(127.6350 mm, 95.2500 mm): Footprint R32
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(116.2050 mm, 84.4550 mm): Footprint R33
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(156.2100 mm, 95.2500 mm): Footprint R34
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(146.0500 mm, 95.2500 mm): Footprint R35
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(177.8000 mm, 100.9650 mm): Footprint R36
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(167.6400 mm, 98.4250 mm): Footprint R37
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(187.9600 mm, 98.4250 mm): Footprint R38
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(187.9600 mm, 101.6000 mm): Footprint R39
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(25.4000 mm, 154.9400 mm): Footprint R40
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(14.6050 mm, 86.9950 mm): Footprint R41
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(79.3750 mm, 155.5750 mm): Footprint R42
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(89.5350 mm, 155.5750 mm): Footprint R43
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(96.5200 mm, 130.8100 mm): Footprint R44
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(99.6950 mm, 155.5750 mm): Footprint R45
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(163.8300 mm, 151.1300 mm): Footprint R46
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(163.8300 mm, 154.3050 mm): Footprint R47
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(48.8950 mm, 58.4200 mm): Footprint R48
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(22.2250 mm, 41.9100 mm): Footprint R49
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(32.3850 mm, 41.9100 mm): Footprint R50
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(12.0650 mm, 39.3700 mm): Footprint R51
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(69.2150 mm, 48.2600 mm): Footprint R52
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(79.3750 mm, 48.2600 mm): Footprint R53
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(75.5650 mm, 19.6850 mm): Footprint R54
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(90.8050 mm, 29.8450 mm): Footprint R55
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(173.9900 mm, 147.9550 mm): Footprint R56
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(191.7700 mm, 148.5900 mm): Footprint R57
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(43.1800 mm, 45.7200 mm): Footprint R58
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(59.6900 mm, 15.2400 mm): Footprint R59
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(173.9900 mm, 151.1300 mm): Footprint R60
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(59.6900 mm, 18.4150 mm): Footprint R61
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(69.8500 mm, 16.5100 mm): Footprint R62
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(23.4950 mm, 36.1950 mm): Footprint R63
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(20.9550 mm, 36.1950 mm): Footprint R64
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(68.5800 mm, 88.2650 mm): Footprint R65
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(95.2500 mm, 43.1800 mm): Footprint R66
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(110.4900 mm, 147.9550 mm): Footprint R67
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(110.4900 mm, 151.1300 mm): Footprint R68
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(109.8550 mm, 155.5750 mm): Footprint R69
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(109.2200 mm, 97.1550 mm): Footprint R70
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(114.9350 mm, 120.6500 mm): Footprint R71
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(69.2150 mm, 155.5750 mm): Footprint R72
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(59.0550 mm, 155.5750 mm): Footprint R73
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(35.5600 mm, 154.9400 mm): Footprint R74
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(120.6500 mm, 151.1300 mm): Footprint R75
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(80.0100 mm, 16.5100 mm): Footprint R76
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(14.6050 mm, 83.1850 mm): Footprint R77
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(90.8050 mm, 26.6700 mm): Footprint R78
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(103.5050 mm, 15.8750 mm): Footprint R79
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(106.0450 mm, 39.3700 mm): Footprint R80
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(130.1750 mm, 154.3050 mm): Footprint R81
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(153.6700 mm, 154.3050 mm): Footprint R82
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(109.2200 mm, 87.6300 mm): Footprint R83
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(109.2200 mm, 90.8050 mm): Footprint R84
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(109.2200 mm, 93.9800 mm): Footprint R85
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(113.0300 mm, 100.3300 mm): Footprint R86
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(123.1900 mm, 98.4250 mm): Footprint R87
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(196.9100 mm, 120.7600 mm): Segment of U21 on F.Silkscreen
+    @(196.9770 mm, 119.3000 mm): Reference field of C10
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(196.3420 mm, 127.0000 mm): Reference field of C1
+    @(196.2750 mm, 130.9200 mm): Segment of U23 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(186.4850 mm, 149.1248 mm): Segment of C24 on F.Silkscreen
+    @(185.4200 mm, 148.6370 mm): Reference field of C11
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(185.4200 mm, 148.6370 mm): Reference field of C11
+    @(186.2350 mm, 148.8748 mm): Segment of C24 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(185.4200 mm, 148.6370 mm): Reference field of C11
+    @(187.9600 mm, 146.3200 mm): Circle of C24 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(192.3100 mm, 147.2200 mm): Segment of R57 on F.Silkscreen
+    @(195.5800 mm, 147.7010 mm): Reference field of R31
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(195.5800 mm, 147.7010 mm): Reference field of R31
+    @(195.5800 mm, 148.5900 mm): Value field of R57 (220)
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(182.7530 mm, 138.4300 mm): Reference field of U46
+    @(182.9400 mm, 143.6200 mm): Segment of U19 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(182.9400 mm, 138.3200 mm): Segment of U19 on F.Silkscreen
+    @(182.7530 mm, 138.4300 mm): Reference field of U46
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(172.7000 mm, 88.6250 mm): Segment of D23 on F.Silkscreen
+    @(172.2120 mm, 90.1700 mm): Reference field of D23
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(175.2600 mm, 90.1700 mm): Arc of D23 on F.Silkscreen
+    @(178.8160 mm, 90.1700 mm): Reference field of D24
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(175.2600 mm, 90.1700 mm): Arc of D23 on F.Silkscreen
+    @(178.8160 mm, 90.1700 mm): Reference field of D24
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(179.3040 mm, 88.6250 mm): Segment of D24 on F.Silkscreen
+    @(178.8160 mm, 90.1700 mm): Reference field of D24
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(180.3400 mm, 93.2180 mm): Reference field of R22
+    @(181.8640 mm, 90.1700 mm): Circle of D24 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(181.8640 mm, 90.1700 mm): Arc of D24 on F.Silkscreen
+    @(185.4200 mm, 90.1700 mm): Reference field of D25
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(185.4200 mm, 90.1700 mm): Reference field of D25
+    @(181.8640 mm, 90.1700 mm): Arc of D24 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(180.3400 mm, 93.2180 mm): Reference field of R22
+    @(181.8640 mm, 90.1700 mm): Arc of D24 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(185.9080 mm, 88.6250 mm): Segment of D25 on F.Silkscreen
+    @(185.4200 mm, 90.1700 mm): Reference field of D25
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(196.8500 mm, 90.0430 mm): Reference field of R20
+    @(193.5800 mm, 90.2700 mm): Segment of R15 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(188.4680 mm, 90.1700 mm): Arc of D25 on F.Silkscreen
+    @(190.5000 mm, 93.2180 mm): Reference field of R23
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(196.8500 mm, 90.0430 mm): Reference field of R20
+    @(196.8500 mm, 88.9000 mm): Value field of R15 (10K)
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(138.9180 mm, 131.1700 mm): Segment of D12 on F.Silkscreen
+    @(138.4300 mm, 132.7150 mm): Reference field of D12
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(145.0340 mm, 132.7150 mm): Reference field of D13
+    @(141.4780 mm, 132.7150 mm): Arc of D12 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(141.4780 mm, 132.7150 mm): Arc of D12 on F.Silkscreen
+    @(145.0340 mm, 132.7150 mm): Reference field of D13
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(145.0340 mm, 132.7150 mm): Reference field of D13
+    @(145.5220 mm, 131.1700 mm): Segment of D13 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(151.6380 mm, 132.7150 mm): Reference field of D14
+    @(148.0820 mm, 132.7150 mm): Arc of D13 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(148.0820 mm, 132.7150 mm): Arc of D13 on F.Silkscreen
+    @(151.6380 mm, 132.7150 mm): Reference field of D14
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(152.1260 mm, 131.1700 mm): Segment of D14 on F.Silkscreen
+    @(151.6380 mm, 132.7150 mm): Reference field of D14
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(154.6860 mm, 132.7150 mm): Arc of D14 on F.Silkscreen
+    @(158.2420 mm, 132.7150 mm): Reference field of D15
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(154.6860 mm, 132.7150 mm): Arc of D14 on F.Silkscreen
+    @(158.2420 mm, 132.7150 mm): Reference field of D15
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(158.7300 mm, 131.1700 mm): Segment of D15 on F.Silkscreen
+    @(158.2420 mm, 132.7150 mm): Reference field of D15
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(141.9860 mm, 125.7300 mm): Reference field of D80
+    @(142.4740 mm, 124.1850 mm): Segment of D80 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(148.5900 mm, 125.7300 mm): Reference field of D81
+    @(145.0340 mm, 125.7300 mm): Arc of D80 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(148.5900 mm, 125.7300 mm): Reference field of D81
+    @(145.0340 mm, 125.7300 mm): Arc of D80 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(148.5900 mm, 125.7300 mm): Reference field of D81
+    @(149.0780 mm, 124.1850 mm): Segment of D81 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(134.8740 mm, 132.7150 mm): Arc of D11 on F.Silkscreen
+    @(138.4300 mm, 132.7150 mm): Reference field of D12
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(134.8740 mm, 132.7150 mm): Arc of D11 on F.Silkscreen
+    @(138.4300 mm, 132.7150 mm): Reference field of D12
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(131.8260 mm, 132.7150 mm): Reference field of D11
+    @(132.3140 mm, 131.1700 mm): Segment of D11 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(131.8260 mm, 132.7150 mm): Reference field of D11
+    @(128.2700 mm, 132.7150 mm): Arc of D10 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(128.2700 mm, 132.7150 mm): Arc of D10 on F.Silkscreen
+    @(131.8260 mm, 132.7150 mm): Reference field of D11
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(135.3820 mm, 125.7300 mm): Reference field of D79
+    @(135.8700 mm, 124.1850 mm): Segment of D79 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(135.3820 mm, 125.7300 mm): Reference field of D79
+    @(131.8260 mm, 125.7300 mm): Arc of D78 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(138.4300 mm, 125.7300 mm): Arc of D79 on F.Silkscreen
+    @(140.9700 mm, 122.9360 mm): Reference field of R97
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(141.9860 mm, 125.7300 mm): Reference field of D80
+    @(138.4300 mm, 125.7300 mm): Arc of D79 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(141.9860 mm, 125.7300 mm): Reference field of D80
+    @(138.4300 mm, 125.7300 mm): Arc of D79 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(128.9050 mm, 122.9360 mm): Reference field of R95
+    @(131.8260 mm, 125.7300 mm): Arc of D78 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(125.2220 mm, 132.7150 mm): Reference field of D10
+    @(125.7100 mm, 131.1700 mm): Segment of D10 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(124.4600 mm, 147.9550 mm): Value field of R24 (220)
+    @(124.4600 mm, 148.7600 mm): Reference field of R75
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(137.1600 mm, 150.2410 mm): Reference field of R25
+    @(131.3500 mm, 149.7600 mm): Segment of R94 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(130.7150 mm, 152.9350 mm): Segment of R81 on F.Silkscreen
+    @(134.6200 mm, 153.4160 mm): Reference field of R94
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(133.6040 mm, 140.9700 mm): Reference field of U49
+    @(134.0450 mm, 143.6200 mm): Segment of U22 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(137.1600 mm, 150.2410 mm): Reference field of R25
+    @(137.8900 mm, 149.7600 mm): Segment of R94 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(147.3200 mm, 150.2410 mm): Reference field of R26
+    @(141.5100 mm, 149.7600 mm): Segment of R96 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(144.7800 mm, 153.4160 mm): Reference field of R96
+    @(144.0500 mm, 152.9350 mm): Segment of R98 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(147.3200 mm, 154.3050 mm): Value field of R98 (220)
+    @(144.7800 mm, 153.4160 mm): Reference field of R96
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(144.7800 mm, 153.4160 mm): Reference field of R96
+    @(144.0500 mm, 153.2650 mm): Segment of R98 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(147.3200 mm, 150.2410 mm): Reference field of R26
+    @(148.0500 mm, 149.7600 mm): Segment of R96 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(157.4800 mm, 151.1300 mm): Value field of R29 (220)
+    @(157.4800 mm, 150.2410 mm): Reference field of R28
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(157.4800 mm, 150.2410 mm): Reference field of R28
+    @(154.2100 mm, 149.7600 mm): Segment of R29 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(154.2100 mm, 152.9350 mm): Segment of R82 on F.Silkscreen
+    @(157.4800 mm, 153.4160 mm): Reference field of R29
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(124.4600 mm, 150.2410 mm): Reference field of R24
+    @(124.4600 mm, 151.1300 mm): Value field of R75 (1K)
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(124.4600 mm, 150.2410 mm): Reference field of R24
+    @(121.1900 mm, 149.7600 mm): Segment of R75 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(127.7300 mm, 149.3250 mm): Segment of R24 on F.Silkscreen
+    @(124.4600 mm, 148.7600 mm): Reference field of R75
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(133.9850 mm, 154.3050 mm): Value field of R81 (220)
+    @(134.6200 mm, 153.4160 mm): Reference field of R94
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(177.8000 mm, 150.2410 mm): Reference field of R56
+    @(177.8000 mm, 151.1300 mm): Value field of R60 (220)
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(174.5300 mm, 149.7600 mm): Segment of R60 on F.Silkscreen
+    @(177.8000 mm, 150.2410 mm): Reference field of R56
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(161.2900 mm, 132.7150 mm): Arc of D15 on F.Silkscreen
+    @(160.6550 mm, 135.3020 mm): Reference field of C21
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(160.6550 mm, 135.3020 mm): Reference field of C21
+    @(161.2900 mm, 132.7150 mm): Circle of D15 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(161.2900 mm, 132.7150 mm): Circle of D15 on F.Silkscreen
+    @(160.0200 mm, 129.9210 mm): Reference field of R27
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(164.8460 mm, 132.7150 mm): Reference field of D16
+    @(165.3340 mm, 131.1700 mm): Segment of D16 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(161.2900 mm, 132.7150 mm): Arc of D15 on F.Silkscreen
+    @(164.8460 mm, 132.7150 mm): Reference field of D16
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(161.2900 mm, 132.7150 mm): Arc of D15 on F.Silkscreen
+    @(164.8460 mm, 132.7150 mm): Reference field of D16
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(161.2900 mm, 132.7150 mm): Arc of D15 on F.Silkscreen
+    @(160.0200 mm, 129.9210 mm): Reference field of R27
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(175.9550 mm, 120.7600 mm): Segment of U20 on F.Silkscreen
+    @(175.7680 mm, 118.1100 mm): Reference field of U21
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(160.6550 mm, 139.6600 mm): Value field of C21 (0.1µF)
+    @(161.7980 mm, 140.9700 mm): Reference field of U19
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(161.7980 mm, 140.9700 mm): Reference field of U19
+    @(161.7250 mm, 137.3900 mm): Segment of C21 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(171.4500 mm, 132.7150 mm): Reference field of D17
+    @(167.8940 mm, 132.7150 mm): Arc of D16 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(167.8940 mm, 132.7150 mm): Arc of D16 on F.Silkscreen
+    @(170.1800 mm, 129.9210 mm): Reference field of R30
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(171.4500 mm, 132.7150 mm): Reference field of D17
+    @(167.8940 mm, 132.7150 mm): Arc of D16 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(167.8940 mm, 132.7150 mm): Circle of D16 on F.Silkscreen
+    @(170.1800 mm, 129.9210 mm): Reference field of R30
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(171.4500 mm, 132.7150 mm): Reference field of D17
+    @(171.9380 mm, 131.1700 mm): Segment of D17 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(157.4800 mm, 154.3050 mm): Value field of R82 (220)
+    @(157.4800 mm, 153.4160 mm): Reference field of R29
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(167.6400 mm, 153.4160 mm): Reference field of R46
+    @(164.3700 mm, 152.9350 mm): Segment of R47 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(167.6400 mm, 153.4160 mm): Reference field of R46
+    @(167.6400 mm, 154.3050 mm): Value field of R47 (220)
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(122.1740 mm, 125.7300 mm): Reference field of D77
+    @(122.6620 mm, 124.1850 mm): Segment of D77 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(118.6180 mm, 125.7300 mm): Arc of D76 on F.Silkscreen
+    @(122.1740 mm, 125.7300 mm): Reference field of D77
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(125.2220 mm, 125.7300 mm): Arc of D77 on F.Silkscreen
+    @(128.7780 mm, 125.7300 mm): Reference field of D78
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(125.2220 mm, 125.7300 mm): Arc of D77 on F.Silkscreen
+    @(128.7780 mm, 125.7300 mm): Reference field of D78
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(129.2660 mm, 124.1850 mm): Segment of D78 on F.Silkscreen
+    @(128.7780 mm, 125.7300 mm): Reference field of D78
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(135.3820 mm, 125.7300 mm): Reference field of D79
+    @(131.8260 mm, 125.7300 mm): Arc of D78 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(131.4450 mm, 97.5360 mm): Reference field of R32
+    @(123.7300 mm, 97.0550 mm): Segment of R87 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(130.2700 mm, 97.0550 mm): Segment of R87 on F.Silkscreen
+    @(131.4450 mm, 97.5360 mm): Reference field of R32
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(154.2100 mm, 97.0550 mm): Segment of R90 on F.Silkscreen
+    @(160.0200 mm, 97.5360 mm): Reference field of R34
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(160.7500 mm, 97.0550 mm): Segment of R90 on F.Silkscreen
+    @(160.0200 mm, 97.5360 mm): Reference field of R34
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(165.1600 mm, 110.6000 mm): Segment of U7 on F.Silkscreen
+    @(164.9730 mm, 107.9500 mm): Reference field of U9
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(144.0500 mm, 97.0550 mm): Segment of R89 on F.Silkscreen
+    @(149.8600 mm, 97.5360 mm): Reference field of R35
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(149.8600 mm, 97.5360 mm): Reference field of R35
+    @(150.5900 mm, 97.0550 mm): Segment of R89 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(139.1250 mm, 110.6000 mm): Segment of U17 on F.Silkscreen
+    @(138.9380 mm, 107.9500 mm): Reference field of U7
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(188.5000 mm, 100.2300 mm): Segment of R39 on F.Silkscreen
+    @(191.7700 mm, 100.7110 mm): Reference field of R38
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(191.7700 mm, 100.7110 mm): Reference field of R38
+    @(191.7700 mm, 101.6000 mm): Value field of R39 (220)
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(188.5000 mm, 103.4050 mm): Segment of R101 on F.Silkscreen
+    @(191.7700 mm, 103.8860 mm): Reference field of R39
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(191.7700 mm, 107.9500 mm): Value field of R102 (220)
+    @(191.7700 mm, 107.0610 mm): Reference field of R101
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(188.5000 mm, 106.5800 mm): Segment of R102 on F.Silkscreen
+    @(191.7700 mm, 107.0610 mm): Reference field of R101
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(191.7700 mm, 103.8860 mm): Reference field of R39
+    @(191.7700 mm, 104.7750 mm): Value field of R101 (220)
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(191.7700 mm, 105.5800 mm): Reference field of R102
+    @(191.7700 mm, 104.7750 mm): Value field of R101 (220)
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(188.5000 mm, 106.1450 mm): Segment of R101 on F.Silkscreen
+    @(191.7700 mm, 105.5800 mm): Reference field of R102
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(49.3830 mm, 138.7900 mm): Segment of D57 on F.Silkscreen
+    @(48.8950 mm, 140.3350 mm): Reference field of D57
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(46.1010 mm, 115.5700 mm): Reference field of D27
+    @(46.5890 mm, 114.0250 mm): Segment of D27 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(53.1930 mm, 114.0250 mm): Segment of D28 on F.Silkscreen
+    @(52.7050 mm, 115.5700 mm): Reference field of D28
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(49.1490 mm, 115.5700 mm): Arc of D27 on F.Silkscreen
+    @(52.7050 mm, 115.5700 mm): Reference field of D28
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(49.1490 mm, 115.5700 mm): Arc of D27 on F.Silkscreen
+    @(52.7050 mm, 115.5700 mm): Reference field of D28
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(39.9850 mm, 114.0250 mm): Segment of D26 on F.Silkscreen
+    @(39.4970 mm, 115.5700 mm): Reference field of D26
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(42.5450 mm, 115.5700 mm): Arc of D26 on F.Silkscreen
+    @(46.1010 mm, 115.5700 mm): Reference field of D27
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(46.1010 mm, 115.5700 mm): Reference field of D27
+    @(42.5450 mm, 115.5700 mm): Arc of D26 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(17.7800 mm, 135.3820 mm): Reference field of C5
+    @(19.7800 mm, 135.3550 mm): Segment of R3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(25.9080 mm, 144.7800 mm): Reference field of U31
+    @(26.0950 mm, 146.1600 mm): Segment of U1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(27.1780 mm, 134.6200 mm): Reference field of U6
+    @(24.4000 mm, 135.2550 mm): Circle of C6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(22.7330 mm, 124.4600 mm): Reference field of U4
+    @(22.9200 mm, 127.1100 mm): Segment of U2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(84.7090 mm, 140.3350 mm): Reference field of D53
+    @(81.1530 mm, 140.3350 mm): Arc of D55 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(81.1530 mm, 140.3350 mm): Arc of D55 on F.Silkscreen
+    @(84.7090 mm, 140.3350 mm): Reference field of D53
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(85.1970 mm, 138.7900 mm): Segment of D53 on F.Silkscreen
+    @(84.7090 mm, 140.3350 mm): Reference field of D53
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(78.5930 mm, 138.7900 mm): Segment of D55 on F.Silkscreen
+    @(78.1050 mm, 140.3350 mm): Reference field of D55
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(74.5490 mm, 140.3350 mm): Arc of D56 on F.Silkscreen
+    @(78.1050 mm, 140.3350 mm): Reference field of D55
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(74.5490 mm, 140.3350 mm): Arc of D56 on F.Silkscreen
+    @(78.1050 mm, 140.3350 mm): Reference field of D55
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(78.1650 mm, 151.2400 mm): Segment of U53 on F.Silkscreen
+    @(77.9780 mm, 148.5900 mm): Reference field of U50
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(91.3130 mm, 140.3350 mm): Reference field of D52
+    @(87.7570 mm, 140.3350 mm): Arc of D53 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(91.3130 mm, 140.3350 mm): Reference field of D52
+    @(87.7570 mm, 140.3350 mm): Arc of D53 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(78.8670 mm, 115.5700 mm): Reference field of D32
+    @(75.5650 mm, 115.5700 mm): Arc of D31 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(75.5650 mm, 115.5700 mm): Arc of D31 on F.Silkscreen
+    @(78.8670 mm, 115.5700 mm): Reference field of D32
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(78.8670 mm, 115.5700 mm): Reference field of D32
+    @(79.3550 mm, 114.0250 mm): Segment of D32 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(85.4710 mm, 115.5700 mm): Reference field of D33
+    @(81.9150 mm, 115.5700 mm): Arc of D32 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(81.9150 mm, 115.5700 mm): Arc of D32 on F.Silkscreen
+    @(85.4710 mm, 115.5700 mm): Reference field of D33
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(85.4710 mm, 115.5700 mm): Reference field of D33
+    @(85.9590 mm, 114.0250 mm): Segment of D33 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(91.9480 mm, 114.3000 mm): Reference field of U8
+    @(88.5190 mm, 115.5700 mm): Arc of D33 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(113.0300 mm, 96.2660 mm): Reference field of R85
+    @(113.0300 mm, 97.1550 mm): Value field of R70 (220)
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(118.7450 mm, 120.6500 mm): Value field of R71 (220)
+    @(118.7450 mm, 119.7610 mm): Reference field of R92
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(118.7450 mm, 119.7610 mm): Reference field of R92
+    @(115.4750 mm, 119.2800 mm): Segment of R71 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(113.5700 mm, 98.9600 mm): Segment of R86 on F.Silkscreen
+    @(113.0300 mm, 99.4410 mm): Reference field of R70
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(113.0300 mm, 96.2660 mm): Reference field of R85
+    @(109.7600 mm, 95.7850 mm): Segment of R70 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(20.6450 mm, 89.2500 mm): Segment of SW2 on F.Silkscreen
+    @(18.4150 mm, 89.2810 mm): Reference field of R41
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(22.9200 mm, 101.4900 mm): Segment of U3 on F.Silkscreen
+    @(22.7330 mm, 100.9650 mm): Reference field of R6
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(19.4110 mm, 19.4100 mm): Segment of D49 on F.Silkscreen
+    @(18.9230 mm, 20.9550 mm): Reference field of D49
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(30.4600 mm, 74.6550 mm): Segment of D58 on F.Silkscreen
+    @(29.9720 mm, 76.2000 mm): Reference field of D58
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(32.5120 mm, 20.3200 mm): Reference field of D44
+    @(33.0000 mm, 18.7750 mm): Segment of D44 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(39.1160 mm, 20.3200 mm): Reference field of D45
+    @(35.5600 mm, 20.3200 mm): Arc of D44 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(39.1160 mm, 20.3200 mm): Reference field of D45
+    @(35.5600 mm, 20.3200 mm): Arc of D44 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(39.1160 mm, 20.3200 mm): Reference field of D45
+    @(39.6040 mm, 18.7750 mm): Segment of D45 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(45.7200 mm, 20.3200 mm): Reference field of D46
+    @(42.1640 mm, 20.3200 mm): Arc of D45 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(45.7200 mm, 20.3200 mm): Reference field of D46
+    @(42.1640 mm, 20.3200 mm): Arc of D45 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(45.7200 mm, 20.3200 mm): Reference field of D46
+    @(46.2080 mm, 18.7750 mm): Segment of D46 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(21.9710 mm, 20.9550 mm): Arc of D49 on F.Silkscreen
+    @(25.5270 mm, 20.9550 mm): Reference field of D48
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(21.9710 mm, 20.9550 mm): Arc of D49 on F.Silkscreen
+    @(25.5270 mm, 20.9550 mm): Reference field of D48
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(33.0200 mm, 76.2000 mm): Arc of D58 on F.Silkscreen
+    @(36.5760 mm, 76.2000 mm): Reference field of D59
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(33.0200 mm, 76.2000 mm): Arc of D58 on F.Silkscreen
+    @(36.5760 mm, 76.2000 mm): Reference field of D59
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(37.0640 mm, 74.6550 mm): Segment of D59 on F.Silkscreen
+    @(36.5760 mm, 76.2000 mm): Reference field of D59
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(39.6240 mm, 76.2000 mm): Arc of D59 on F.Silkscreen
+    @(43.1800 mm, 76.2000 mm): Reference field of D60
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(39.6240 mm, 76.2000 mm): Arc of D59 on F.Silkscreen
+    @(43.1800 mm, 76.2000 mm): Reference field of D60
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(43.6680 mm, 74.6550 mm): Segment of D60 on F.Silkscreen
+    @(43.1800 mm, 76.2000 mm): Reference field of D60
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(49.7840 mm, 76.2000 mm): Reference field of D61
+    @(46.2280 mm, 76.2000 mm): Arc of D60 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(46.2280 mm, 76.2000 mm): Arc of D60 on F.Silkscreen
+    @(49.7840 mm, 76.2000 mm): Reference field of D61
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(49.7840 mm, 76.2000 mm): Reference field of D61
+    @(50.2720 mm, 74.6550 mm): Segment of D61 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(56.3880 mm, 76.2000 mm): Reference field of D62
+    @(52.8320 mm, 76.2000 mm): Arc of D61 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(52.8320 mm, 76.2000 mm): Arc of D61 on F.Silkscreen
+    @(56.3880 mm, 76.2000 mm): Reference field of D62
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(56.8760 mm, 74.6550 mm): Segment of D62 on F.Silkscreen
+    @(56.3880 mm, 76.2000 mm): Reference field of D62
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(59.4360 mm, 76.2000 mm): Arc of D62 on F.Silkscreen
+    @(62.9920 mm, 76.2000 mm): Reference field of D63
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(59.4360 mm, 76.2000 mm): Arc of D62 on F.Silkscreen
+    @(62.9920 mm, 76.2000 mm): Reference field of D63
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(63.4800 mm, 74.6550 mm): Segment of D63 on F.Silkscreen
+    @(62.9920 mm, 76.2000 mm): Reference field of D63
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(66.0400 mm, 76.2000 mm): Arc of D63 on F.Silkscreen
+    @(69.5960 mm, 76.2000 mm): Reference field of D64
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(66.0400 mm, 76.2000 mm): Arc of D63 on F.Silkscreen
+    @(69.5960 mm, 76.2000 mm): Reference field of D64
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(70.0840 mm, 74.6550 mm): Segment of D64 on F.Silkscreen
+    @(69.5960 mm, 76.2000 mm): Reference field of D64
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(72.6440 mm, 76.2000 mm): Arc of D64 on F.Silkscreen
+    @(76.2000 mm, 76.2000 mm): Reference field of D65
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(76.2000 mm, 76.2000 mm): Reference field of D65
+    @(72.6440 mm, 76.2000 mm): Arc of D64 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(52.3240 mm, 20.3200 mm): Reference field of D47
+    @(48.7680 mm, 20.3200 mm): Arc of D46 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(48.7680 mm, 20.3200 mm): Arc of D46 on F.Silkscreen
+    @(52.3240 mm, 20.3200 mm): Reference field of D47
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(52.3240 mm, 20.3200 mm): Reference field of D47
+    @(52.8120 mm, 18.7750 mm): Segment of D47 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(63.5000 mm, 17.5260 mm): Reference field of R59
+    @(63.5000 mm, 18.4150 mm): Value field of R61 (220)
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(63.5000 mm, 17.5260 mm): Reference field of R59
+    @(60.2300 mm, 17.0450 mm): Segment of R61 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(83.8200 mm, 18.7960 mm): Reference field of R76
+    @(76.1050 mm, 18.3150 mm): Segment of R54 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(82.6450 mm, 18.3150 mm): Segment of R54 on F.Silkscreen
+    @(83.8200 mm, 18.7960 mm): Reference field of R76
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(59.3090 mm, 115.5700 mm): Reference field of D29
+    @(55.7530 mm, 115.5700 mm): Arc of D28 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(55.7530 mm, 115.5700 mm): Arc of D28 on F.Silkscreen
+    @(59.3090 mm, 115.5700 mm): Reference field of D29
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(59.3090 mm, 115.5700 mm): Reference field of D29
+    @(59.7970 mm, 114.0250 mm): Segment of D29 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(62.3570 mm, 115.5700 mm): Arc of D29 on F.Silkscreen
+    @(65.9130 mm, 115.5700 mm): Reference field of D30
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(62.3570 mm, 115.5700 mm): Arc of D29 on F.Silkscreen
+    @(65.9130 mm, 115.5700 mm): Reference field of D30
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(65.9130 mm, 115.5700 mm): Reference field of D30
+    @(66.4010 mm, 114.0250 mm): Segment of D30 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(72.5170 mm, 115.5700 mm): Reference field of D31
+    @(68.9610 mm, 115.5700 mm): Arc of D30 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(68.9610 mm, 115.5700 mm): Arc of D30 on F.Silkscreen
+    @(72.5170 mm, 115.5700 mm): Reference field of D31
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(73.0050 mm, 114.0250 mm): Segment of D31 on F.Silkscreen
+    @(72.5170 mm, 115.5700 mm): Reference field of D31
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(61.4680 mm, 104.1400 mm): Reference field of U13
+    @(61.6550 mm, 106.7900 mm): Segment of U14 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(66.8020 mm, 93.4250 mm): Reference field of C16
+    @(66.7350 mm, 95.9950 mm): Segment of U47 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(66.8020 mm, 93.4250 mm): Reference field of C16
+    @(66.7950 mm, 98.4850 mm): Segment of U47 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(73.1520 mm, 95.1700 mm): Reference field of C17
+    @(73.4600 mm, 97.5600 mm): Segment of C19 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(72.3900 mm, 95.3300 mm): Value field of C19 (0.1µF)
+    @(73.1520 mm, 95.1700 mm): Reference field of C17
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(71.5010 mm, 140.3350 mm): Reference field of D56
+    @(71.9890 mm, 138.7900 mm): Segment of D56 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(62.3570 mm, 140.3350 mm): Reference field of D51
+    @(62.8450 mm, 138.7900 mm): Segment of D51 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(62.3570 mm, 140.3350 mm): Reference field of D51
+    @(58.8010 mm, 140.3350 mm): Arc of D54 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(62.3570 mm, 140.3350 mm): Reference field of D51
+    @(58.8010 mm, 140.3350 mm): Arc of D54 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(56.2410 mm, 138.7900 mm): Segment of D54 on F.Silkscreen
+    @(55.7530 mm, 140.3350 mm): Reference field of D54
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(17.1450 mm, 97.6160 mm): PCB text 'Man/Auto' on F.Silkscreen
+    @(23.3680 mm, 96.1390 mm): Reference field of D35
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(198.1200 mm, 127.0000 mm): Value field of C1 (0.1µF)
+    @(198.1200 mm, 124.4600 mm): PTH pad 1 [VCC] of C1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(198.7550 mm, 119.3400 mm): Value field of C10 (0.1µF)
+    @(198.7550 mm, 121.8400 mm): PTH pad 2 [GND] of C10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(198.7550 mm, 119.3400 mm): Value field of C10 (0.1µF)
+    @(198.7550 mm, 116.8400 mm): PTH pad 1 [VCC] of C10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(198.1200 mm, 127.0000 mm): Value field of C1 (0.1µF)
+    @(198.1200 mm, 129.4600 mm): PTH pad 2 [GND] of C1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(185.4200 mm, 152.9950 mm): Value field of C11 (0.1µF)
+    @(185.4200 mm, 150.4950 mm): PTH pad 1 [VCC] of C11
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(187.9600 mm, 142.7800 mm): Reference field of C24
+    @(187.3250 mm, 142.2400 mm): PTH pad 2 [/A register/CLK] of U46
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(187.9600 mm, 142.7800 mm): Reference field of C24
+    @(189.8650 mm, 142.2400 mm): PTH pad 3 [Net-(U44-Pad11)] of U46
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(182.7530 mm, 138.4300 mm): Reference field of U46
+    @(181.6100 mm, 137.1600 mm): PTH pad 9 [/ALU/~{FI}] of U19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(196.8500 mm, 86.5300 mm): Reference field of R15
+    @(196.8500 mm, 85.7250 mm): PTH pad 8 [GND] of U38
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(181.6100 mm, 103.2510 mm): Reference field of R36
+    @(179.7050 mm, 104.1400 mm): PTH pad 11 [/A register/BUS_0] of U9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(181.6100 mm, 103.2510 mm): Reference field of R36
+    @(182.2450 mm, 104.1400 mm): PTH pad 10 [/A register/~{AI}] of U9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.1600 mm, 150.2410 mm): Reference field of R25
+    @(138.4300 mm, 151.1300 mm): PTH pad 2 [GND] of R94
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(144.7800 mm, 153.4160 mm): Reference field of R96
+    @(143.5100 mm, 154.3050 mm): PTH pad 1 [Net-(D80-Pad1)] of R98
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.3200 mm, 150.2410 mm): Reference field of R26
+    @(148.5900 mm, 151.1300 mm): PTH pad 2 [GND] of R96
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(185.4200 mm, 152.9950 mm): Value field of C11 (0.1µF)
+    @(185.4200 mm, 155.4950 mm): PTH pad 2 [GND] of C11
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(160.6550 mm, 139.6600 mm): Value field of C21 (0.1µF)
+    @(160.6550 mm, 137.1600 mm): PTH pad 1 [VCC] of C21
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(160.6550 mm, 139.6600 mm): Value field of C21 (0.1µF)
+    @(160.6550 mm, 142.1600 mm): PTH pad 2 [GND] of C21
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(161.7980 mm, 140.9700 mm): Reference field of U19
+    @(160.6550 mm, 142.1600 mm): PTH pad 2 [GND] of C21
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(167.6400 mm, 145.6690 mm): Reference field of R104
+    @(166.3700 mm, 144.7800 mm): PTH pad 2 [GND] of U19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(167.6400 mm, 145.6690 mm): Reference field of R104
+    @(168.9100 mm, 144.7800 mm): PTH pad 3 [/ALU/CF] of U19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(154.8130 mm, 118.1100 mm): Reference field of U20
+    @(153.6700 mm, 117.4750 mm): PTH pad 2 [GND] of R99
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(196.3420 mm, 97.7500 mm): Reference field of C22
+    @(195.5800 mm, 98.4250 mm): PTH pad 2 [GND] of R38
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(198.1200 mm, 97.7500 mm): Value field of C22 (0.1µF)
+    @(198.1200 mm, 100.2500 mm): PTH pad 2 [GND] of C22
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(198.1200 mm, 97.7500 mm): Value field of C22 (0.1µF)
+    @(198.1200 mm, 95.2500 mm): PTH pad 1 [VCC] of C22
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(198.1200 mm, 101.0120 mm): Reference field of C23
+    @(198.1200 mm, 100.2500 mm): PTH pad 2 [GND] of C22
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(198.1200 mm, 105.3700 mm): Value field of C23 (0.1µF)
+    @(198.1200 mm, 107.8700 mm): PTH pad 2 [GND] of C23
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(198.1200 mm, 105.3700 mm): Value field of C23 (0.1µF)
+    @(198.1200 mm, 102.8700 mm): PTH pad 1 [VCC] of C23
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(191.7700 mm, 113.4110 mm): Reference field of R103
+    @(193.0400 mm, 114.3000 mm): PTH pad 10 [Net-(D78-Pad2)] of U21
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(191.7700 mm, 113.4110 mm): Reference field of R103
+    @(190.5000 mm, 114.3000 mm): PTH pad 11 [Net-(U18-Pad3)] of U21
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(17.7800 mm, 137.1600 mm): Value field of C5 (0.01µF)
+    @(15.3200 mm, 137.1600 mm): PTH pad 2 [GND] of C5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(17.7800 mm, 137.1600 mm): Value field of C5 (0.01µF)
+    @(20.3200 mm, 137.1600 mm): PTH pad 1 [Net-(C5-Pad1)] of C5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(15.2400 mm, 115.6100 mm): Value field of C3 (0.1µF)
+    @(15.2400 mm, 118.1100 mm): PTH pad 1 [Net-(C3-Pad1)] of C3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(27.4320 mm, 151.7650 mm): Reference field of R1
+    @(26.6700 mm, 151.7650 mm): PTH pad 2 [Net-(R1-Pad2)] of R2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(91.5200 mm, 132.7150 mm): Value field of C2 (0.01µF)
+    @(88.9800 mm, 132.7150 mm): PTH pad 2 [GND] of C2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(91.5200 mm, 132.7150 mm): Value field of C2 (0.01µF)
+    @(93.9800 mm, 132.7150 mm): PTH pad 1 [Net-(C2-Pad1)] of C2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(91.5200 mm, 130.9370 mm): Reference field of C2
+    @(90.8050 mm, 130.1750 mm): PTH pad 6 [Net-(U51-Pad1)] of U51
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(113.0300 mm, 99.4410 mm): Reference field of R70
+    @(113.0300 mm, 100.3300 mm): PTH pad 1 [Net-(D68-Pad1)] of R86
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(22.7330 mm, 100.9650 mm): Reference field of R6
+    @(21.5900 mm, 100.3300 mm): PTH pad 5 [Net-(C4-Pad1)] of U3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(43.1800 mm, 43.6880 mm): Reference field of R58
+    @(43.1800 mm, 43.1800 mm): PTH pad 1 [/MAR/A0] of U24
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(79.3750 mm, 21.9710 mm): Reference field of R54
+    @(77.4700 mm, 22.8600 mm): PTH pad 13 [/A register/BUS_1] of U27
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(79.3750 mm, 21.9710 mm): Reference field of R54
+    @(80.0100 mm, 22.8600 mm): PTH pad 12 [Net-(U25-Pad6)] of U27
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(73.6600 mm, 18.7960 mm): Reference field of R62
+    @(75.5650 mm, 19.6850 mm): PTH pad 1 [Net-(D40-Pad1)] of R54
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(83.8200 mm, 18.7960 mm): Reference field of R76
+    @(83.1850 mm, 19.6850 mm): PTH pad 2 [GND] of R54
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(15.2400 mm, 115.6100 mm): Value field of C3 (0.1µF)
+    @(15.2400 mm, 113.1100 mm): PTH pad 2 [GND] of C3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(37.4650 mm, 102.8300 mm): Value field of C15 (0.1µF)
+    @(37.4650 mm, 105.3300 mm): PTH pad 2 [GND] of C15
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(37.4650 mm, 102.8300 mm): Value field of C15 (0.1µF)
+    @(37.4650 mm, 100.3300 mm): PTH pad 1 [VCC] of C15
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(68.5800 mm, 93.4250 mm): Value field of C16 (0.1µF)
+    @(68.5800 mm, 95.8850 mm): PTH pad 1 [VCC] of C16
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(68.5800 mm, 93.4250 mm): Value field of C16 (0.1µF)
+    @(68.5800 mm, 90.8850 mm): PTH pad 2 [GND] of C16
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(68.5800 mm, 90.2970 mm): Reference field of R65
+    @(68.5800 mm, 90.8850 mm): PTH pad 2 [GND] of C16
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(72.3900 mm, 95.3300 mm): Value field of C19 (0.1µF)
+    @(72.3900 mm, 92.7900 mm): PTH pad 2 [GND] of C19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.9300 mm, 95.2100 mm): Value field of C17 (0.1µF)
+    @(74.9300 mm, 97.7100 mm): PTH pad 2 [GND] of C17
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.9300 mm, 95.2100 mm): Value field of C17 (0.1µF)
+    @(74.9300 mm, 92.7100 mm): PTH pad 1 [VCC] of C17
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(72.3900 mm, 95.3300 mm): Value field of C19 (0.1µF)
+    @(72.3900 mm, 97.7900 mm): PTH pad 1 [VCC] of C19
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(37.4650 mm, 98.5520 mm): Reference field of C15
+    @(37.4650 mm, 97.1550 mm): PTH pad 1 [GND] of U47
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(154.9400 mm, 55.4990 mm): Reference field of R7
+    @(156.2100 mm, 54.6100 mm): PTH pad 11 [Net-(U40-Pad1)] of U45
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(154.9400 mm, 55.4990 mm): Reference field of R7
+    @(153.6700 mm, 54.6100 mm): PTH pad 10 [Net-(U40-Pad9)] of U45
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(194.3100 mm, 46.3150 mm): Value field of C14 (0.1µF)
+    @(194.3100 mm, 43.8150 mm): PTH pad 1 [VCC] of C14
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(194.3100 mm, 46.3150 mm): Value field of C14 (0.1µF)
+    @(194.3100 mm, 48.8150 mm): PTH pad 2 [GND] of C14
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(100.9650 mm, 22.9070 mm): Reference field of C8
+    @(100.3300 mm, 22.2250 mm): PTH pad 4 [Net-(U39-Pad4)] of U39
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(100.9650 mm, 27.2650 mm): Value field of C8 (0.01µF)
+    @(100.9650 mm, 29.7650 mm): PTH pad 2 [GND] of C8
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(100.9650 mm, 27.2650 mm): Value field of C8 (0.01µF)
+    @(100.9650 mm, 24.7650 mm): PTH pad 1 [Net-(C8-Pad1)] of C8
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(92.0750 mm, 41.4020 mm): Reference field of C12
+    @(92.7100 mm, 40.6400 mm): PTH pad 4 [Net-(U33-Pad6)] of U34
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(92.0750 mm, 45.6800 mm): Value field of C12 (0.1µF)
+    @(92.0750 mm, 48.1800 mm): PTH pad 2 [GND] of C12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(191.7700 mm, 70.0200 mm): Reference field of R12
+    @(191.1350 mm, 69.2150 mm): PTH pad 5 [Net-(SW5-Pad5)] of SW5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(191.7700 mm, 70.0200 mm): Reference field of R12
+    @(193.6750 mm, 69.2150 mm): PTH pad 6 [Net-(SW5-Pad6)] of SW5
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(180.8480 mm, 55.2450 mm): Reference field of U18
+    @(179.7050 mm, 56.5150 mm): PTH pad 8 [VCC] of U37
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(131.4450 mm, 97.5360 mm): Reference field of R32
+    @(130.8100 mm, 98.4250 mm): PTH pad 2 [GND] of R87
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(131.4450 mm, 97.5360 mm): Reference field of R32
+    @(133.3500 mm, 98.4250 mm): PTH pad 1 [Net-(D70-Pad1)] of R88
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(135.1280 mm, 81.9150 mm): Reference field of U35
+    @(133.9850 mm, 81.2800 mm): PTH pad 2 [GND] of R14
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(149.8600 mm, 97.5360 mm): Reference field of R35
+    @(151.1300 mm, 98.4250 mm): PTH pad 2 [GND] of R89
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(101.6000 mm, 45.6800 mm): Value field of C9 (0.01µF)
+    @(101.6000 mm, 48.1800 mm): PTH pad 2 [GND] of C9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(101.6000 mm, 41.3220 mm): Reference field of C9
+    @(100.3300 mm, 40.6400 mm): PTH pad 7 [/A register/CLK] of U34
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(101.6000 mm, 41.3220 mm): Reference field of C9
+    @(102.8700 mm, 40.6400 mm): PTH pad 8 [GND] of U34
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(101.6000 mm, 45.6800 mm): Value field of C9 (0.01µF)
+    @(101.6000 mm, 43.1800 mm): PTH pad 1 [Net-(C9-Pad1)] of C9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(128.4800 mm, 46.9900 mm): Reference field of U45
+    @(127.6350 mm, 45.7200 mm): PTH pad 11 [Net-(D85-Pad2)] of U36
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(123.8250 mm, 37.3380 mm): Reference field of R17
+    @(123.8250 mm, 36.1950 mm): PTH pad 8 [/A register/BUS_3] of U44
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.7950 mm, 55.4150 mm): Reference field of R8
+    @(138.4300 mm, 54.6100 mm): PTH pad 4 [Net-(U44-Pad12)] of U45
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(160.0200 mm, 97.5360 mm): Reference field of R34
+    @(161.2900 mm, 98.4250 mm): PTH pad 2 [GND] of R90
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(16.5100 mm, 53.3400 mm): Value field of C4 (0.01µF)
+    @(14.0500 mm, 53.3400 mm): PTH pad 2 [GND] of C4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(20.1930 mm, 48.8950 mm): Reference field of U32
+    @(19.0500 mm, 49.5300 mm): PTH pad 1 [GND] of SW4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(18.4150 mm, 89.2810 mm): Reference field of R41
+    @(17.1450 mm, 90.2500 mm): PTH pad 2 [GND] of SW2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(18.4150 mm, 89.2810 mm): Reference field of R41
+    @(19.1450 mm, 90.2500 mm): PTH pad 3 [Net-(R6-Pad2)] of SW2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(12.0650 mm, 85.0900 mm): Value field of C18 (0.1µF)
+    @(12.0650 mm, 87.5500 mm): PTH pad 2 [GND] of C18
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(12.0650 mm, 85.0900 mm): Value field of C18 (0.1µF)
+    @(12.0650 mm, 82.5500 mm): PTH pad 1 [VCC] of C18
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(16.5100 mm, 53.3400 mm): Value field of C4 (0.01µF)
+    @(19.0500 mm, 53.3400 mm): PTH pad 1 [Net-(C4-Pad1)] of C4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(18.8940 mm, 71.9050 mm): Reference field of J1
+    @(17.7800 mm, 72.3900 mm): PTH pad 12 [Net-(D40-Pad2)] of U29
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(18.8940 mm, 71.9050 mm): Reference field of J1
+    @(20.3200 mm, 72.3900 mm): PTH pad 11 [Net-(U29-Pad11)] of U29
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(92.0750 mm, 45.6800 mm): Value field of C12 (0.1µF)
+    @(92.0750 mm, 43.1800 mm): PTH pad 1 [VCC] of C12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(92.0750 mm, 41.4020 mm): Reference field of C12
+    @(90.1700 mm, 40.6400 mm): PTH pad 3 [Net-(U33-Pad3)] of U34
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(89.5350 mm, 45.6800 mm): Value field of C20 (0.1µF)
+    @(89.5350 mm, 43.1800 mm): PTH pad 1 [VCC] of C20
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(102.7430 mm, 49.5300 mm): Reference field of U36
+    @(101.6000 mm, 48.1800 mm): PTH pad 2 [GND] of C9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(104.0130 mm, 32.3850 mm): Reference field of U44
+    @(102.8700 mm, 33.0200 mm): PTH pad 9 [/Control logic/~{MI}] of U34
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(89.5350 mm, 45.6800 mm): Value field of C20 (0.1µF)
+    @(89.5350 mm, 48.1800 mm): PTH pad 2 [GND] of C20
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(83.1850 mm, 50.5460 mm): Reference field of R53
+    @(84.4550 mm, 51.4350 mm): PTH pad 14 [/A register/BUS_3] of U30
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(83.1850 mm, 50.5460 mm): Reference field of R53
+    @(81.9150 mm, 51.4350 mm): PTH pad 15 [/A register/BUS_4] of U30
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(104.7750 mm, 54.1450 mm): Reference field of R11
+    @(104.7750 mm, 53.3400 mm): PTH pad 1 [GND] of U36
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(109.8550 mm, 41.6560 mm): Reference field of R80
+    @(109.8550 mm, 42.5450 mm): PTH pad 1 [Net-(D2-Pad1)] of R16
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(12.0650 mm, 31.0750 mm): Value field of C7 (0.01µF)
+    @(12.0650 mm, 28.5750 mm): PTH pad 1 [/A register/CLK] of C7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(12.0650 mm, 31.0750 mm): Value field of C7 (0.01µF)
+    @(12.0650 mm, 33.5750 mm): PTH pad 2 [Net-(C7-Pad2)] of C7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(12.0650 mm, 26.7170 mm): Reference field of C7
+    @(12.0650 mm, 25.9550 mm): PTH pad 2 [GND] of C13
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(12.0650 mm, 23.4550 mm): Value field of C13 (0.1µF)
+    @(12.0650 mm, 25.9550 mm): PTH pad 2 [GND] of C13
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(12.0650 mm, 23.4550 mm): Value field of C13 (0.1µF)
+    @(12.0650 mm, 20.9550 mm): PTH pad 1 [VCC] of C13
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(36.1950 mm, 44.1960 mm): Reference field of R50
+    @(34.9250 mm, 45.0850 mm): PTH pad 11 [Net-(U32-Pad11)] of U32
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(36.1950 mm, 44.1960 mm): Reference field of R50
+    @(37.4650 mm, 45.0850 mm): PTH pad 10 [Net-(U32-Pad10)] of U32
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(113.6650 mm, 40.5130 mm): Reference field of R16
+    @(113.6650 mm, 39.3700 mm): PTH pad 2 [GND] of R80
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(94.6150 mm, 32.1310 mm): Reference field of R55
+    @(95.2500 mm, 33.0200 mm): PTH pad 12 [/A register/BUS_1] of U34
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(94.6150 mm, 32.1310 mm): Reference field of R55
+    @(92.7100 mm, 33.0200 mm): PTH pad 13 [/A register/BUS_2] of U34
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(83.0580 mm, 36.8300 mm): Reference field of U34
+    @(81.9150 mm, 35.5600 mm): PTH pad 9 [Net-(U25-Pad9)] of U25
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(73.0250 mm, 50.5460 mm): Reference field of R52
+    @(74.2950 mm, 51.4350 mm): PTH pad 18 [/A register/BUS_7] of U30
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(73.0250 mm, 50.5460 mm): Reference field of R52
+    @(71.7550 mm, 51.4350 mm): PTH pad 19 [/Control logic/~{RO}] of U30
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(179.1970 mm, 155.9560 mm): PCB text '©2018 Ben Eater — Rev A' on B.Silkscreen
+    @(185.4200 mm, 155.4950 mm): PTH pad 2 [GND] of C11
+
+** Found 1 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(199.3900 mm, 145.4150 mm): PTH pad 2 [GND] of R31
+    @(200.0250 mm, 142.2400 mm): PTH pad 7 [GND] of U46
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
